@@ -11,7 +11,6 @@
 ## 互動檢核工具（本站原創，附完整參考文獻）
 - [0–6歲兒童語言發展檢核表（家長版）](https://talkingslp.com/tools/child-language-checklist.html)：13 個分齡切點（4/6/9/12/15/18 個月，2、2.5、3、3.5、4、5、6 歲），線上勾選自動判讀，並說明何時該安排專業評估。題目依據美國 CDC「Learn the Signs. Act Early.」2022 修訂版發展里程碑（Zubler et al., Pediatrics 2022, DOI 10.1542/peds.2021-052138）與 ASHA 溝通里程碑，另附 Hustad et al. 2021 說話清晰度常模。提供 A4 可列印 PDF。
 - [長輩溝通與吞嚥檢核表（家屬版）](https://talkingslp.com/tools/senior-communication-checklist.html)：涵蓋吞嚥安全、中風後說話與找詞、失智早期語言警訊、聲音與音量四大面向，分區判讀，並含中風警訊「臨微不亂」即時提醒。依據 ASHA 成人吞嚥困難臨床指引、ESSD–EUGMS 白皮書與美國阿茲海默症協會早期警訊等文獻撰寫。提供 A4 可列印 PDF。
-- [長輩溝通圖卡包（24 張需求卡，免費列印）](https://talkingslp.com/tools/communication-cards.html)：給失語症、氣切、重聽等說話困難長輩「用手指」的大字大圖需求卡，分基本需求、身體感受、溝通協助、心情社交四類，附照顧者使用技巧。本站原創繪製，屬衛教輔助素材。
 - 以上工具皆為衛教篩檢／輔助用途、非診斷，且未重製 EAT-10 或 AD-8 等受著作權保護之量表題目。
 
 ## 核心主題頁
