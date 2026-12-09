@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5BRTBQSC');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>慢慢說：失語症居家找詞練習｜語聲山語</title>
+<meta name="description" content="給失語症長輩家人使用的居家找詞練習工具：看圖說名稱，提示由少到多，記錄每個詞需要的提示，練習摘要可傳給語言治療師。紀錄只存在你的裝置。">
+<link rel="canonical" href="https://talkingslp.com/tools/word-finding-practice.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://talkingslp.com/tools/word-finding-practice.html">
+<meta property="og:site_name" content="語聲山語">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="慢慢說：失語症居家找詞練習｜語聲山語">
+<meta property="og:description" content="給失語症長輩家人使用的居家找詞練習工具：看圖說名稱，提示由少到多，記錄每個詞需要的提示，練習摘要可傳給語言治療師。紀錄只存在你的裝置。">
+<meta property="og:image" content="https://talkingslp.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"慢慢說：失語症居家找詞練習","url":"https://talkingslp.com/tools/word-finding-practice.html","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":"zh-Hant","isAccessibleForFree":true,"description":"給失語症長輩家人使用的居家找詞練習工具：看圖說名稱，提示由少到多，記錄每個詞需要的提示，練習摘要可傳給語言治療師。紀錄只存在你的裝置。","publisher":{"@type":"Organization","name":"語聲山語 語言治療衛教平台","url":"https://talkingslp.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://talkingslp.com/"},{"@type":"ListItem","position":2,"name":"工具資源","item":"https://talkingslp.com/resources.html"},{"@type":"ListItem","position":3,"name":"慢慢說：失語症居家找詞練習","item":"https://talkingslp.com/tools/word-finding-practice.html"}]}
+</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 語聲山語 site system (SITE_GUIDELINE.md) + the practice tool, elder edition: larger type, taller lines, higher contrast */
+:root{
+  --mist:#eef1ea; --cloud:#f7f6f1; --tea-light:#b7c4a8; --tea:#7d8f6f;
+  --tea-deep:#55674a; --pine:#3d4a38; --ink:#242a21; --earth:#8f7554; --earth-light:#d9cdbb;
+  --paper:#fbfaf6; --act:#93502c; --hint:#9a6a2f; --hint-soft:#f8f1e4; --hint-line:#d8bf94;
+  color-scheme: light;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:var(--paper);line-height:1.95;font-weight:400;font-size:1.08rem;}
+h1,h2,h3,h4{font-family:'Noto Serif TC',serif;font-weight:600;color:var(--pine);}
+a{color:inherit;text-decoration:none;}
+button,input{font-family:inherit;font-size:inherit;color:inherit;}
+button{cursor:pointer;}
+:focus-visible{outline:3px solid var(--tea);outline-offset:3px;}
+.container{max-width:880px;margin:0 auto;padding:0 24px;}
+
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(251,250,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid rgba(125,143,111,.22);}
+header .nav{max-width:1000px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Noto Serif TC',serif;font-size:1.25rem;font-weight:700;color:var(--tea-deep);letter-spacing:.12em;}
+.logo svg{width:28px;height:28px;}
+.back-link{border:1px solid var(--tea-light);color:var(--tea-deep);border-radius:3px;padding:8px 16px;font-size:.92rem;white-space:nowrap;}
+.back-link:hover{background:var(--mist);}
+
+.page-hero{padding:130px 0 44px;background:linear-gradient(180deg,#e3e8d8,var(--paper));}
+.crumbs{font-size:.88rem;color:var(--earth);margin-bottom:18px;}
+.crumbs a:hover{color:var(--tea-deep);text-decoration:underline;}
+.kanji{font-size:.85rem;letter-spacing:.4em;color:var(--tea-deep);margin-bottom:12px;}
+.page-hero h1{font-size:2.1rem;line-height:1.45;margin-bottom:16px;text-wrap:balance;}
+.page-hero p{max-width:680px;color:#4c5446;}
+
+main{padding:46px 0 70px;}
+section{margin-bottom:46px;}
+h2{font-size:1.45rem;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid rgba(125,143,111,.25);}
+p{margin-bottom:15px;}
+.note-box{background:var(--mist);border-left:4px solid var(--tea);border-radius:0 4px 4px 0;padding:20px 24px;margin:22px 0;font-size:1rem;}
+.note-box p:last-child{margin-bottom:0;}
+.note-box strong{color:var(--tea-deep);font-weight:500;}
+.cite{font-size:.7em;color:var(--tea-deep);vertical-align:super;font-weight:500;margin-left:1px;}
+.inline{color:var(--tea-deep);text-decoration:underline;text-underline-offset:3px;}
+
+/* buttons (site) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tea-deep);color:#fff;border-radius:3px;padding:14px 28px;font-size:1.05rem;border:1px solid var(--tea-deep);letter-spacing:.12em;transition:background .25s;}
+.btn:hover{background:var(--pine);border-color:var(--pine);}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--tea-light);color:var(--tea-deep);border-radius:3px;padding:13px 24px;font-size:1.02rem;background:#fff;letter-spacing:.08em;transition:background .25s;}
+.btn-ghost:hover{background:var(--mist);}
+.btn-hint{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--hint-line);color:var(--hint);border-radius:3px;padding:13px 24px;font-size:1.05rem;background:var(--hint-soft);letter-spacing:.12em;transition:background .25s;}
+.btn-hint:hover{background:#f2e6d0;}
+.btn-text{background:none;border:0;color:var(--tea-deep);font-size:.98rem;padding:10px 8px;display:inline-flex;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--tea-light);}
+.block{width:100%;}
+.btn svg,.btn-ghost svg,.btn-hint svg,.btn-text svg{flex:none;}
+
+/* tool panel */
+.tool{background:var(--cloud);border:1px solid rgba(125,143,111,.22);border-radius:5px;padding:28px;scroll-margin-top:84px;}
+.tool-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;}
+.tool .label{font-size:.82rem;letter-spacing:.3em;color:var(--earth);}
+.tool h3{font-size:1.25rem;margin-bottom:6px;}
+.field{margin-bottom:24px;}
+.field > .fl{display:block;font-family:'Noto Serif TC',serif;font-weight:600;color:var(--pine);font-size:1.1rem;margin-bottom:10px;}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.chip{border:1px solid var(--tea-light);background:#fff;color:var(--tea-deep);border-radius:3px;padding:9px 18px;font-size:1rem;min-height:46px;letter-spacing:.06em;}
+.chip[aria-pressed="true"]{background:var(--tea-deep);border-color:var(--tea-deep);color:#fff;}
+.input{border:1px solid var(--tea-light);background:#fff;border-radius:3px;padding:9px 14px;min-height:46px;font-size:1rem;width:11rem;max-width:100%;}
+.input:focus{outline:none;border-color:var(--tea-deep);}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.theme{background:#fff;border:1px solid rgba(125,143,111,.22);border-radius:4px;padding:14px 16px;text-align:left;display:flex;flex-direction:column;gap:10px;transition:border-color .25s,box-shadow .25s;}
+.theme:hover{border-color:var(--tea-light);box-shadow:0 10px 24px -16px rgba(61,74,56,.35);}
+.theme[aria-pressed="true"]{border-color:var(--tea-deep);box-shadow:0 0 0 1px var(--tea-deep) inset;}
+.theme .tn{display:flex;justify-content:space-between;align-items:baseline;gap:8px;}
+.theme b{font-family:'Noto Serif TC',serif;font-weight:600;color:var(--pine);font-size:1.08rem;letter-spacing:.06em;}
+.theme small{color:var(--earth);font-size:.82rem;}
+.theme .tag{font-size:.74rem;color:var(--tea-deep);background:var(--mist);border-radius:20px;padding:1px 10px;letter-spacing:.08em;}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;}
+.strip span{aspect-ratio:1;background:var(--mist);border-radius:3px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.strip svg{width:100%;height:auto;}
+.strip img{width:100%;height:100%;object-fit:cover;}
+.start-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:6px;}
+.muted{color:#5d6657;}
+.fine{font-size:.88rem;color:#5d6657;line-height:1.8;margin:0;}
+
+/* practice */
+.progress{display:grid;gap:4px;margin-bottom:18px;}
+.progress span{height:3px;background:rgba(125,143,111,.22);}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;}
+.pic{background:var(--mist);border:1px solid rgba(125,143,111,.18);border-radius:4px;aspect-ratio:5/4;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.pic svg{width:86%;height:auto;}
+.pic img{width:100%;height:100%;object-fit:cover;}
+.side{display:flex;flex-direction:column;gap:14px;min-width:0;}
+.ask{font-family:'Noto Serif TC',serif;font-size:1.45rem;color:var(--pine);line-height:1.5;margin:0;}
+.ask small{display:block;font-family:'Noto Sans TC',sans-serif;font-size:.95rem;color:var(--earth);margin-top:4px;}
+.ladder{display:grid;gap:3px;}
+.ladder span{height:4px;background:rgba(125,143,111,.2);}
+.ladder span.on{background:var(--hint-line);}
+.ladder span.now{background:var(--hint);}
+.ladder-l{display:grid;gap:3px;font-size:.78rem;color:var(--earth);text-align:center;letter-spacing:.08em;margin-top:6px;}
+.ladder-l .now{color:var(--hint);font-weight:700;}
+.past{font-size:.95rem;color:#5d6657;margin:0;}
+.past b{font-weight:500;color:var(--pine);margin-right:10px;font-size:.85rem;letter-spacing:.12em;}
+.hint{background:var(--hint-soft);border-left:4px solid var(--hint);border-radius:0 4px 4px 0;padding:16px 20px;}
+.hint .lv{font-size:.82rem;letter-spacing:.3em;color:var(--hint);margin-bottom:4px;}
+.hint .tx{font-family:'Noto Serif TC',serif;font-size:1.5rem;line-height:1.6;color:var(--ink);font-weight:600;margin:0 0 10px;}
+.actions{display:flex;flex-direction:column;gap:10px;}
+.reveal{text-align:center;padding:6px 0 4px;}
+.reveal .head{font-size:.9rem;letter-spacing:.3em;color:var(--tea-deep);margin-bottom:2px;}
+.reveal .head.calm{color:var(--earth);}
+.reveal .word{font-family:'Noto Serif TC',serif;font-size:3.4rem;font-weight:700;color:var(--pine);letter-spacing:.2em;padding-left:.2em;line-height:1.35;}
+.reveal .alt{font-size:.92rem;color:var(--earth);margin:0;}
+.reveal .badge{display:inline-block;margin-top:10px;font-size:.88rem;background:var(--mist);color:var(--tea-deep);border-radius:20px;padding:3px 14px;letter-spacing:.06em;}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.recdot{width:10px;height:10px;border-radius:50%;background:var(--act);display:inline-block;}
+@media (prefers-reduced-motion:no-preference){.recdot{animation:blink 1s infinite}@keyframes blink{50%{opacity:.25}}.hint{animation:rise .3s ease-out}@keyframes rise{from{opacity:.3;transform:translateY(6px)}to{opacity:1;transform:none}}}
+
+/* summary + records */
+.res-list{background:#fff;border:1px solid rgba(125,143,111,.18);border-radius:4px;padding:4px 20px;margin-bottom:18px;}
+.res{display:grid;grid-template-columns:5rem minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 0;border-bottom:1px dashed rgba(125,143,111,.3);}
+.res:last-child{border-bottom:0;}
+.res .w{font-family:'Noto Serif TC',serif;font-size:1.3rem;font-weight:600;color:var(--pine);letter-spacing:.1em;}
+.res .st{font-size:.9rem;white-space:nowrap;}
+.meter{display:grid;gap:3px;}
+.meter span{height:6px;background:rgba(125,143,111,.15);}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px;}
+.stat{background:var(--cloud);border:1px solid rgba(125,143,111,.22);border-radius:4px;padding:16px 18px;}
+.stat b{display:block;font-family:'Noto Serif TC',serif;font-size:1.9rem;color:var(--pine);line-height:1.3;font-variant-numeric:tabular-nums;}
+.stat span{font-size:.88rem;color:var(--earth);}
+.chart-box{background:var(--cloud);border:1px solid rgba(125,143,111,.22);border-radius:4px;padding:20px 22px;margin-bottom:18px;}
+.chart-box h3{font-size:1.1rem;margin-bottom:2px;}
+.chart{height:150px;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;align-items:end;border-bottom:1px solid rgba(125,143,111,.3);margin-top:14px;}
+.chart div{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;}
+.chart i{display:block;width:100%;max-width:34px;background:var(--tea-light);}
+.chart i.last{background:var(--tea-deep);}
+.chart em{font-style:normal;font-size:.74rem;color:var(--earth);font-variant-numeric:tabular-nums;}
+.chart-x{display:flex;justify-content:space-between;font-size:.8rem;color:var(--earth);margin-top:6px;}
+.empty{background:var(--cloud);border:1px dashed rgba(125,143,111,.35);border-radius:4px;padding:26px;text-align:center;color:#5d6657;}
+
+/* family */
+.fam-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-bottom:18px;}
+.fam{background:#fff;border:1px solid rgba(125,143,111,.22);border-radius:4px;overflow:hidden;}
+.fam img{width:100%;aspect-ratio:1;object-fit:cover;display:block;}
+.fam .fr{display:flex;justify-content:space-between;align-items:center;padding:6px 6px 6px 14px;}
+.fam b{font-family:'Noto Serif TC',serif;color:var(--pine);font-weight:600;letter-spacing:.08em;}
+.fam button{background:none;border:0;color:var(--earth);font-size:.85rem;padding:8px;text-decoration:underline;}
+.add-fam{background:var(--cloud);border:1px solid rgba(125,143,111,.22);border-radius:5px;padding:22px;display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;align-items:start;}
+.drop{position:relative;aspect-ratio:1;border:1px dashed var(--tea);border-radius:4px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--tea-deep);font-size:.92rem;overflow:hidden;padding:10px;}
+.drop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;}
+
+/* method ladder table */
+.ladder-table{background:var(--cloud);border:1px solid rgba(125,143,111,.22);border-radius:4px;padding:6px 22px;margin:18px 0 20px;}
+.ladder-table div{display:grid;grid-template-columns:2.2rem 4.5rem minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(125,143,111,.3);}
+.ladder-table div:last-child{border-bottom:0;}
+.lvn{width:30px;height:30px;line-height:30px;text-align:center;border-radius:3px;background:var(--tea-deep);color:#fff;font-family:'Noto Serif TC',serif;font-size:.95rem;}
+.ladder-table b{font-family:'Noto Serif TC',serif;font-weight:600;color:var(--pine);letter-spacing:.1em;}
+.ladder-table span:last-child{color:#4c5446;}
+
+details.faq{border-bottom:1px solid rgba(125,143,111,.2);padding:16px 0;}
+details.faq summary{cursor:pointer;font-family:'Noto Serif TC',serif;font-weight:500;color:var(--pine);list-style:none;position:relative;padding-right:28px;font-size:1.08rem;}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:'+';position:absolute;right:4px;top:-2px;color:var(--tea);font-size:1.3rem;}
+details.faq[open] summary::after{content:'–';}
+details.faq p{margin:12px 0 0;font-size:1rem;color:#41493d;}
+.references{margin-top:44px;padding-top:24px;border-top:1px solid rgba(125,143,111,.25);}
+.references h2{font-size:1.2rem;}
+.references ol{margin-left:22px;font-size:.88rem;line-height:1.95;color:#4c5446;}
+.references li{margin-bottom:10px;}
+.disclaimer{margin-top:28px;background:var(--mist);border-radius:4px;padding:20px 24px;font-size:.95rem;color:#4c5446;}
+footer{background:var(--pine);color:#dde4d4;padding:40px 0 30px;text-align:center;font-size:.9rem;}
+footer a{color:#dde4d4;text-decoration:underline;}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:var(--pine);color:#fff;padding:12px 20px;border-radius:3px;font-size:.95rem;max-width:min(30rem,calc(100% - 32px));z-index:200;box-shadow:0 12px 30px -10px rgba(0,0,0,.35);}
+
+@media(max-width:720px){
+  .stage{grid-template-columns:1fr;gap:18px;}
+}
+@media(max-width:600px){
+  body{font-size:1.05rem;}
+  .page-hero{padding:112px 0 34px;}
+  .page-hero h1{font-size:1.7rem;}
+  .container{padding:0 16px;}
+  .tool{padding:20px 16px;}
+  h2{font-size:1.28rem;}
+  .themes{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .add-fam{grid-template-columns:1fr;}
+  .drop{max-width:200px;}
+  .res{grid-template-columns:4.2rem minmax(0,1fr);}
+  .res .st{grid-column:2;}
+  .reveal .word{font-size:2.8rem;}
+  .back-link{padding:6px 12px;font-size:.86rem;}
+}
+</style>
+<meta name="google-adsense-account" content="ca-pub-3965776072484563">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3965776072484563" crossorigin="anonymous"></script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BRTBQSC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header>
+  <div class="nav">
+    <a class="logo" href="../index.html">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4C16 4 8 12 8 19a8 8 0 0 0 16 0c0-7-8-15-8-15z" fill="#7d8f6f" opacity=".5"/><path d="M16 9c0 0-5 5.5-5 10a5 5 0 0 0 10 0c0-4.5-5-10-5-10z" fill="#55674a"/></svg>
+      語聲山語
+    </a>
+    <a class="back-link" href="../resources.html">← 回「工具資源」</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="麵包屑"><a href="../index.html">首頁</a> › <a href="../resources.html">工具資源</a> › <span>慢慢說：失語症居家找詞練習</span></nav>
+    <p class="kanji">居 家 練 習 工 具</p>
+    <h1>慢慢說：失語症居家找詞練習</h1>
+    <p>給失語症長輩的家人使用。畫面出現一張圖，請長輩說出它的名稱；說不出來時，由你按下提示，從意思到字音，一層一層慢慢幫忙。每次練習會記下每個詞需要幾個提示，讓你看見進步。所有紀錄只留在你的手機或電腦上，不會上傳。</p>
+  </div>
+</div>
+
+<main>
+<div class="container">
+
+  <section>
+    <div class="note-box">
+      <p><strong>適合誰使用</strong><br>中風或其他原因造成「想得到、說不出來」的長輩（找詞困難），由家人或照顧者在旁陪練。每次約 5 個詞、5 分鐘，累了就停。</p>
+      <p style="margin-top:10px;">本工具是<strong>練習輔助，不是診斷，也不能取代語言治療</strong>。若長輩正在接受語言治療，建議先問問治療師，哪些詞、哪些提示最適合他。</p>
+    </div>
+  </section>
+
+  <section id="practice" aria-labelledby="practice-h">
+    <h2 id="practice-h">開始練習</h2>
+    <div class="tool" id="tool"></div>
+  </section>
+
+  <section id="record" aria-labelledby="record-h">
+    <h2 id="record-h">練習紀錄</h2>
+    <div id="records"></div>
+  </section>
+
+  <section aria-labelledby="family-h">
+    <h2 id="family-h">用家人照片練習</h2>
+    <p>家人的稱呼，往往是長輩最想說出口的詞。放上家人的照片並輸入稱呼，就能用同樣的方式練習。照片只存在這台裝置，不會上傳。</p>
+    <div id="family"></div>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <h2 id="how-h">提示為什麼要由少到多</h2>
+    <p>找詞困難的長輩，常常知道東西是什麼、也知道怎麼用，只是一時「卡住」說不出名稱。提示由輕到重給，是讓長輩有機會靠自己的力量把詞找回來，而不是一開始就把答案說出來<a class="cite" href="#refs">[2]</a>。</p>
+    <div class="ladder-table">
+      <div><span class="lvn">1</span><b>類別</b><span>這是一種水果。</span></div>
+      <div><span class="lvn">2</span><b>用途</b><span>可以直接咬著吃，也可以打成汁。</span></div>
+      <div><span class="lvn">3</span><b>外觀</b><span>圓圓的，外皮紅紅的。</span></div>
+      <div><span class="lvn">4</span><b>句子</b><span>一天一＿＿，醫生遠離我。</span></div>
+      <div><span class="lvn">5</span><b>字音</b><span>蘋……</span></div>
+      <div><span class="lvn">6</span><b>跟讀</b><span>請跟著我說：蘋果。</span></div>
+    </div>
+    <p>前三層從意思出發，參考語意特徵分析（Semantic Feature Analysis，SFA）的做法：引導長輩想到東西的類別、用途和特徵，透過這些相關的意思把詞帶出來<a class="cite" href="#refs">[1]</a>。後三層才逐步給出句子、第一個字和完整示範。</p>
+  </section>
+
+  <section aria-labelledby="tips-h">
+    <h2 id="tips-h">陪練的五個小提醒</h2>
+    <div class="note-box">
+      <p><strong>一、先等 5 秒。</strong>說不出來時，先安靜等一下再給提示。給長輩時間想，常常比馬上幫忙更有用。</p>
+      <p><strong>二、不用糾正，直接示範。</strong>說錯時不必說「不對」，只要自然地說出正確的詞，例如：對，這是杯子。</p>
+      <p><strong>三、少量、常常練。</strong>每天練幾個詞就好，看到長輩疲倦、煩躁就停下來。</p>
+      <p><strong>四、找安靜的地方。</strong>關小電視聲音，一次只做一件事，長輩比較能專心。</p>
+      <p><strong>五、具體地稱讚。</strong>例如：剛剛是你自己想起來的。讓長輩知道哪裡做得好。</p>
+    </div>
+    <p>想多了解失語症與中風後溝通，可以閱讀本站<a href="../topics/aphasia.html" class="inline">「失語症與中風溝通」主題</a>，或使用<a href="senior-communication-checklist.html" class="inline">長輩溝通與吞嚥檢核表</a>。</p>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">常見問題</h2>
+    <details class="faq"><summary>長輩已經在上語言治療課，還可以在家練嗎？</summary>
+      <p>可以，但建議先問治療師。治療師最清楚長輩目前適合練哪些詞、適合給到第幾層提示。你也可以把本頁的「練習摘要」傳給治療師，讓他了解在家的練習情形。</p></details>
+    <details class="faq"><summary>一直需要很多提示，是不是沒有進步？</summary>
+      <p>不一定。找詞能力的變化通常是慢慢的，同一個詞從需要 5 個提示變成 3 個，也是進步。紀錄的意義在於看見趨勢，而不是每一次的成績。若長時間沒有變化，可以和語言治療師討論。</p></details>
+    <details class="faq"><summary>錄音和照片會被上傳嗎？</summary>
+      <p>不會。錄音只在這次練習中暫時保存，照片和練習紀錄存在你這台裝置的瀏覽器裡，本站看不到也收不到。清除瀏覽器資料或換裝置，紀錄就會消失。</p></details>
+    <details class="faq"><summary>為什麼聽不到唸提示的聲音？</summary>
+      <p>唸提示使用的是手機或電腦內建的語音。請確認手機沒有開靜音、音量已調大；部分 Android 手機需要在設定中安裝中文語音。聽不到時，也可以由陪練者自己唸出來。</p></details>
+  </section>
+
+  <section class="references" id="refs">
+    <h2>參考資料</h2>
+    <ol>
+      <li>Boyle M, Coelho CA. Application of semantic feature analysis as a treatment for aphasic dysnomia. <em>American Journal of Speech-Language Pathology.</em> 1995;4(4):94–98.</li>
+      <li>Linebaugh CW, Lehner LH. Cueing hierarchies and word retrieval: A therapy program. In: Brookshire RH, ed. <em>Clinical Aphasiology: Conference Proceedings.</em> 1977:19–31.</li>
+    </ol>
+    <p style="font-size:.86rem;color:#4c5446;margin-top:16px;">內容說明：本工具的詞彙與提示由語聲山語自行撰寫，練習流程參考上述文獻中的語意特徵分析與提示層級做法，目前正在進行語言治療師審閱。插圖為本站繪製。</p>
+  </section>
+
+  <div class="disclaimer">
+    本工具用於協助家人在家陪伴練習，<strong>不是醫療診斷或治療</strong>，無法取代語言治療師或醫師的專業評估。若長輩突然出現說話困難、口齒不清或單側無力，可能是中風警訊，請立即撥打 119。
+  </div>
+
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p style="font-size:.85rem;line-height:1.9;color:#8a957f;max-width:680px;margin:0 auto 14px;">本網站提供之資訊僅供一般教育參考，不構成醫療診斷或治療建議，亦無法取代語言治療師、醫師之專業評估。如有疑慮，請尋求合格專業人員協助。</p>
+    © 2026 語聲山語 語言治療衛教平台 · talkingslptw@gmail.com · <a href="../index.html">回首頁</a>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+/* 慢慢說・練習插圖：語聲山語線條風格（茶綠描邊、米色與淡色填色），一張圖只有一個物品 */
+const LN = 'stroke="#3d4a38" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"';
+const GROUND = '<path d="M60 150 H140" stroke="#b7c4a8" stroke-width="3" stroke-linecap="round"/>';
+function faceSvg(target){
+  const skin = '#f3e3d3', hair = '#d9cdbb', acc = '#a98f6f';
+  const earR = target === 'ear' ? acc : skin;
+  const hairF = target === 'hair' ? '#b7a58b' : hair;
+  const mouth = target === 'teeth'
+    ? `<path d="M86 120 Q100 138 114 120 Z" fill="#8f5b4d" ${LN}/><path d="M89 121 H111 V126 H89 Z" fill="#ffffff"/>`
+    : `<path d="M88 123 Q100 131 112 123" fill="none" ${LN} ${target==='mouth'?'stroke="#8f5b4d"':''}/>`;
+  const ring = { eye:[116,90,15], ear:[151,94,17], nose:[100,104,14], mouth:[100,125,18], hair:[100,40,16], teeth:[100,125,18] }[target];
+  const from = { eye:[176,40], ear:[188,140], nose:[164,146], mouth:[38,150], hair:[168,14], teeth:[38,150] }[target];
+  const a = Math.atan2(ring[1]-from[1], ring[0]-from[0]);
+  const ex = ring[0] - Math.cos(a)*(ring[2]+4), ey = ring[1] - Math.sin(a)*(ring[2]+4);
+  const h = (d)=>`${(ex-Math.cos(a+d)*11).toFixed(1)},${(ey-Math.sin(a+d)*11).toFixed(1)}`;
+  return `
+    <ellipse cx="51" cy="94" rx="8" ry="13" fill="${skin}" ${LN}/>
+    <ellipse cx="149" cy="94" rx="8" ry="13" fill="${earR}" ${LN}/>
+    <path d="M100 34 C130 34 148 58 148 90 C148 122 126 144 100 144 C74 144 52 122 52 90 C52 58 70 34 100 34 Z" fill="${skin}" ${LN}/>
+    <path d="M52 88 C48 52 72 28 100 28 C128 28 152 52 148 88 C140 66 122 54 100 54 C78 54 60 66 52 88 Z" fill="${hairF}" ${LN}/>
+    <path d="M76 78 Q84 74 92 78 M108 78 Q116 74 124 78" fill="none" ${LN}/>
+    <circle cx="84" cy="90" r="3.6" fill="#3d4a38"/><circle cx="116" cy="90" r="3.6" fill="#3d4a38"/>
+    <path d="M100 94 V108 Q100 112 106 112" fill="none" ${LN}/>
+    ${mouth}
+    <circle cx="${ring[0]}" cy="${ring[1]}" r="${ring[2]}" fill="none" stroke="#8f7554" stroke-width="2.6" stroke-dasharray="4 4"/>
+    <path d="M${from[0]} ${from[1]} L${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="#8f7554" stroke-width="3.4" stroke-linecap="round"/>
+    <polyline points="${h(.5)} ${ex.toFixed(1)},${ey.toFixed(1)} ${h(-.5)}" fill="none" stroke="#8f7554" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+const ILLO = {
+  蘋果: GROUND+`<path d="M100 60 C82 46 46 52 46 90 C46 124 72 146 92 140 C96 139 104 139 108 140 C128 146 154 124 154 90 C154 52 118 46 100 60 Z" fill="#c98b75" ${LN}/><path d="M100 60 C100 48 104 40 110 34" fill="none" ${LN}/><path d="M104 46 C112 32 128 30 138 34 C132 46 116 50 104 46 Z" fill="#b7c4a8" ${LN}/><path d="M66 84 C66 74 72 68 80 66" fill="none" stroke="#f3e3d3" stroke-width="4" stroke-linecap="round"/>`,
+  香蕉: GROUND+`<path d="M46 60 C54 112 102 138 158 120 C166 117 165 106 157 107 C110 118 72 98 60 58 C57 50 45 51 46 60 Z" fill="#e6cf86" ${LN}/><path d="M48 56 L42 46" ${LN}/><path d="M158 120 L166 124" ${LN}/><path d="M62 70 C74 98 108 112 146 110" fill="none" stroke="#c9ad5e" stroke-width="2.4" stroke-linecap="round"/>`,
+  雞蛋: GROUND+`<path d="M100 40 C126 40 140 76 140 102 C140 128 122 144 100 144 C78 144 60 128 60 102 C60 76 74 40 100 40 Z" fill="#fbfaf6" ${LN}/><path d="M78 76 C80 66 86 58 92 54" fill="none" stroke="#e8dcc4" stroke-width="5" stroke-linecap="round"/>`,
+  牛奶: GROUND+`<path d="M40 70 L50 52 H70 L80 70 Z" fill="#eef1ea" ${LN}/><rect x="40" y="70" width="40" height="74" fill="#ffffff" ${LN}/><rect x="41.6" y="94" width="36.8" height="22" fill="#b7c4a8"/><path d="M40 94 H80 M40 116 H80" ${LN}/><path d="M96 40 H152 L145 144 H103 Z" fill="#eef1ea" ${LN}/><path d="M98.2 66 H149.8 L145 144 H103 Z" fill="#ffffff"/><path d="M98.2 66 H149.8" ${LN}/><path d="M96 40 H152 L145 144 H103 Z" fill="none" ${LN}/>`,
+  麵包: GROUND+`<path d="M58 142 V84 C46 82 44 62 62 54 C78 46 90 52 100 52 C110 52 122 46 138 54 C156 62 154 82 142 84 V142 Z" fill="#d6b48a" ${LN}/><path d="M68 134 V88 C58 84 58 68 70 64 C82 58 92 62 100 62 C108 62 118 58 130 64 C142 68 142 84 132 88 V134 Z" fill="#f4e6cc"/>`,
+  饅頭: GROUND+`<path d="M38 132 L48 144 H152 L162 132 Z" fill="#e8dcc4" ${LN}/><path d="M50 132 C50 90 72 62 100 62 C128 62 150 90 150 132 Z" fill="#ffffff" ${LN}/><path d="M80 82 C88 74 96 72 104 72" fill="none" stroke="#e8dcc4" stroke-width="5" stroke-linecap="round"/>`,
+  牙刷: GROUND+`<g transform="rotate(-18 100 96)"><rect x="24" y="96" width="118" height="14" rx="7" fill="#b7c4a8" ${LN}/><rect x="134" y="94" width="42" height="12" rx="4" fill="#b7c4a8" ${LN}/><rect x="138" y="70" width="34" height="22" rx="3" fill="#ffffff" ${LN}/><path d="M146 72 V90 M155 72 V90 M164 72 V90" stroke="#b7c4a8" stroke-width="2.4"/></g>`,
+  杯子: GROUND+`<path d="M138 66 H148 C162 66 168 76 168 88 C168 102 160 110 146 110 H138" fill="none" ${LN}/><path d="M52 42 H140 V128 C140 138 132 144 122 144 H70 C60 144 52 138 52 128 Z" fill="#ffffff" ${LN}/><path d="M52 58 H140" stroke="#eef1ea" stroke-width="4"/>`,
+  筷子: GROUND+`<path d="M40 126 L150 30 L157 36 L48 132 Z" fill="#d6b48a" ${LN}/><path d="M62 136 L168 44 L175 50 L70 142 Z" fill="#c9a274" ${LN}/>`,
+  毛巾: `<path d="M36 44 H164" ${LN}/><circle cx="36" cy="44" r="5" fill="#3d4a38"/><circle cx="164" cy="44" r="5" fill="#3d4a38"/><path d="M62 44 H138 V140 H62 Z" fill="#b7c4a8" ${LN}/><path d="M62 44 H138 V66 H62 Z" fill="#a3b394" ${LN}/><path d="M62 118 H138 M62 126 H138" stroke="#eef1ea" stroke-width="3"/>`,
+  眼鏡: GROUND+`<path d="M42 84 L30 66 M158 84 L170 66" ${LN}/><circle cx="68" cy="92" r="27" fill="#eef1ea" ${LN}/><circle cx="132" cy="92" r="27" fill="#eef1ea" ${LN}/><path d="M95 88 Q100 80 105 88" fill="none" ${LN}/><path d="M56 82 L64 76 M120 82 L128 76" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>`,
+  雨傘: GROUND+`<path d="M100 30 V22" ${LN}/><path d="M30 92 C30 52 64 30 100 30 C136 30 170 52 170 92 C160 84 148 84 138 92 C128 84 112 84 100 92 C88 84 72 84 62 92 C52 84 40 84 30 92 Z" fill="#7d8f6f" ${LN}/><path d="M100 30 C84 46 78 66 78 88 M100 30 C116 46 122 66 122 88" fill="none" stroke="#5d6f51" stroke-width="2.4"/><path d="M100 92 V132 C100 142 84 142 84 132" fill="none" ${LN}/>`,
+  眼睛: faceSvg('eye'), 耳朵: faceSvg('ear'), 鼻子: faceSvg('nose'), 嘴巴: faceSvg('mouth'), 頭髮: faceSvg('hair'), 牙齒: faceSvg('teeth'),
+  椅子: GROUND+`<rect x="62" y="22" width="76" height="52" rx="6" fill="#d6b48a" ${LN}/><path d="M82 30 V66 M100 30 V66 M118 30 V66" stroke="#c9a274" stroke-width="3"/><path d="M70 74 V88 M130 74 V88" ${LN}/><path d="M76 106 V134 M124 106 V134" ${LN}/><path d="M64 102 V144 M136 102 V144" ${LN}/><rect x="54" y="88" width="92" height="14" rx="4" fill="#c9a274" ${LN}/>`,
+  電視: GROUND+`<path d="M88 124 L82 142 H118 L112 124" fill="#55674a" ${LN}/><rect x="26" y="30" width="148" height="94" rx="8" fill="#3d4a38" ${LN}/><rect x="35" y="39" width="130" height="76" rx="3" fill="#55674a"/><path d="M46 52 L70 52" stroke="#7d8f6f" stroke-width="4" stroke-linecap="round"/>`,
+  時鐘: `<circle cx="100" cy="84" r="58" fill="#ffffff" ${LN} stroke-width="4"/><circle cx="100" cy="84" r="49" fill="none" stroke="#eef1ea" stroke-width="3"/><path d="M100 32 V40 M100 128 V136 M48 84 H56 M144 84 H152" ${LN}/><path d="M100 84 V50" ${LN} stroke-width="4"/><path d="M100 84 L124 98" ${LN} stroke-width="4"/><circle cx="100" cy="84" r="5" fill="#8f7554"/>`,
+  冰箱: `<rect x="60" y="12" width="80" height="134" rx="8" fill="#ffffff" ${LN}/><path d="M60 58 H140" ${LN}/><path d="M126 26 V46 M126 70 V102" ${LN} stroke-width="4.5"/><path d="M68 146 V152 M132 146 V152" ${LN}/>`,
+  鑰匙: GROUND+`<path d="M86 78 H168 V92 H164 V106 H156 V92 H150 V104 H142 V92 H86 Z" fill="#e6cf86" ${LN}/><circle cx="62" cy="85" r="26" fill="#e6cf86" ${LN}/><circle cx="56" cy="85" r="9" fill="#eef1ea" ${LN}/>`,
+  枕頭: `<path d="M40 60 C38 48 50 42 62 46 C88 52 112 52 138 46 C150 42 162 48 160 60 C156 82 156 100 160 120 C162 132 150 138 138 134 C112 128 88 128 62 134 C50 138 38 132 40 120 C44 100 44 82 40 60 Z" fill="#ffffff" ${LN}/><path d="M70 72 C90 78 110 78 130 72 M70 112 C90 106 110 106 130 112" fill="none" stroke="#eef1ea" stroke-width="4" stroke-linecap="round"/>`,
+};
+
+const SCENES = ['早餐桌', '隨身日用', '我的身體', '家裡'];
+const LEVEL_NAMES = ['類別', '用途', '外觀', '句子', '字音', '跟讀'];
+const RAW = [
+ ['早餐桌','蘋果','','這是一種水果。','可以直接咬著吃，也可以打成汁來喝。','圓圓的，外皮紅紅的，咬起來脆脆的。','一天一＿＿，醫生遠離我。'],
+ ['早餐桌','香蕉','','這是一種水果。','剝開皮就可以吃，很多人早餐吃。','長長的、彎彎的，熟了是黃色的。','猴子最愛吃＿＿。'],
+ ['早餐桌','雞蛋','蛋','這是一種很常吃的食物。','可以煎、可以水煮，早餐常常吃。','橢圓形，外殼白白的，打破裡面有黃黃的。','早餐來一顆水煮＿＿。'],
+ ['早餐桌','牛奶','鮮奶','這是一種喝的東西。','早上可以配麵包喝，也可以加進咖啡。','白色的，常常裝在紙盒或瓶子裡。','小寶寶喝奶粉，大人喝＿＿。'],
+ ['早餐桌','麵包','吐司','這是一種吃的東西，早餐常吃。','可以塗果醬，或夾火腿、夾蛋。','軟軟的，在烘焙坊買，可以一片一片撕。','早餐做三明治，要用兩片＿＿。'],
+ ['早餐桌','饅頭','','這是一種吃的東西，早餐常吃。','可以直接吃，也可以夾蛋、夾肉鬆。','白白的、軟軟的，是用蒸的。','早餐店有賣包子和＿＿。'],
+ ['隨身日用','牙刷','','這是每天在浴室用的東西。','早晚用它清潔嘴巴裡面。','有長長的柄，一頭有很多細細的毛。','擠一點牙膏在＿＿上。'],
+ ['隨身日用','杯子','水杯、馬克杯','這是廚房、餐桌上的東西。','用來裝水、裝茶來喝。','圓筒形，有的有把手。','口渴了，拿一個＿＿倒水喝。'],
+ ['隨身日用','筷子','','這是吃飯用的餐具。','用來夾菜、夾飯。','兩根長長、細細的，一雙一雙的。','吃飯要拿碗和＿＿。'],
+ ['隨身日用','毛巾','','這是浴室裡的東西。','洗完臉、洗完澡，用來擦乾。','軟軟的布，長方形，常掛在架子上。','洗完澡，用＿＿擦身體。'],
+ ['隨身日用','眼鏡','老花眼鏡','這是戴在身上的東西。','看不清楚的時候戴，看報紙、看電視比較清楚。','兩片透明的玻璃，掛在耳朵和鼻子上。','看報紙看不清楚，要戴＿＿。'],
+ ['隨身日用','雨傘','傘','這是出門會帶的東西。','打開舉在頭上，就不會淋濕，也可以擋太陽。','有長長的柄，打開是圓的，用完可以收起來。','外面下雨了，出門記得帶＿＿。'],
+ ['我的身體','眼睛','','這是身體的一部分。','用來看東西。','長在臉上，有兩個，在眉毛下面。','睡覺的時候要閉上＿＿。'],
+ ['我的身體','耳朵','','這是身體的一部分。','用來聽聲音。','長在頭的兩邊，眼鏡會掛在這裡。','太吵了，趕快把＿＿摀起來。'],
+ ['我的身體','鼻子','','這是身體的一部分。','用來聞味道、呼吸。','在臉的正中間，下面有兩個洞。','感冒的時候，＿＿會塞住。'],
+ ['我的身體','嘴巴','嘴','這是身體的一部分。','用來吃東西、說話。','在臉的下面，張開可以看到牙齒。','吃飯前，先張開＿＿。'],
+ ['我的身體','頭髮','','這是身體的一部分。','可以梳、可以剪，也可以染。','長在最上面，有黑的、也有白的。','太長了，要去理髮店剪＿＿。'],
+ ['我的身體','牙齒','牙','這是身體的一部分。','用來咬東西、嚼東西。','在嘴巴裡，白白的、硬硬的，一顆一顆的。','每天早晚都要刷＿＿。'],
+ ['家裡','椅子','','這是一種家具。','用來坐。','有四隻腳，有的有靠背。','站累了，找一張＿＿坐下來。'],
+ ['家裡','電視','','這是客廳裡，全家一起看的東西。','用來看新聞、看連續劇。','方方的、有黑色的螢幕，用遙控器開。','晚上吃完飯，一起坐在客廳看＿＿。'],
+ ['家裡','時鐘','鐘','這是掛在牆上的東西。','用來看現在幾點。','圓圓的，有長針和短針。','看一下牆上的＿＿，現在幾點了？'],
+ ['家裡','冰箱','','這是廚房裡的電器。','用來放食物，讓東西不會壞掉。','高高大大的，打開裡面冷冷的。','剩菜吃不完，要放進＿＿。'],
+ ['家裡','鑰匙','','這是出門要帶的東西。','用來開門、鎖門。','小小的、金屬做的，常常一串掛在一起。','出門前記得帶＿＿，不然進不了家門。'],
+ ['家裡','枕頭','','這是床上的東西。','睡覺的時候墊在脖子和後腦下面。','軟軟的、長方形，外面套著布套。','睡覺的時候，頭要躺在＿＿上。'],
+];
+
+const WORDS = RAW.map(([scene,w,alt,h1,h2,h3,h4]) => ({
+  id:w, scene, w, alt: alt ? alt.split('、') : [],
+  hints:[h1,h2,h3,h4,w[0]+'……','請跟著我說：'+w],
+}));
+const TIPS = [
+  '長輩說錯時不用糾正，直接自然地說出正確的詞就好，例如：對，這是杯子。',
+  '說不出來時，先安靜等 5 秒再給提示。給長輩時間想，常常比馬上幫忙更有用。',
+  '每天練幾個詞就好，看到長輩疲倦、煩躁就停下來，不用勉強。',
+  '把電視聲音關小，找一個安靜的地方，長輩比較能專心。',
+  '具體地稱讚，例如：剛剛是你自己想起來的。讓長輩知道哪裡做得好。',
+];
+const ELDERS = ['阿嬤','阿公','媽媽','爸爸'];
+
+/* ---------- storage: this device only ---------- */
+const KEY = 'talkingslp.manmanshuo.v1';
+const blank = () => ({ elder:'', levels:6, sessions:[], hist:{}, family:[] });
+let D = blank();
+try { const raw = localStorage.getItem(KEY); if (raw) D = { ...blank(), ...JSON.parse(raw) }; } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(D)); return true; } catch(e) { toast('這台裝置的儲存空間不足，最新紀錄沒有存到。'); return false; } }
+
+/* ---------- helpers ---------- */
+const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = (a) => { a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const dayKey = (t=Date.now()) => { const d=new Date(t); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); };
+const fmtDay = (t) => { const d = new Date(t); return `${d.getMonth()+1}/${d.getDate()}`; };
+const elder = () => D.elder || '長輩';
+const pic = (w) => w.img ? `<img src="${w.img}" alt="${esc(w.w)}的照片">` : `<svg viewBox="0 0 200 160" role="img" aria-label="${esc(w.w)}的圖">${ILLO[w.w]||''}</svg>`;
+function toast(t){ const el=document.getElementById('toast'); el.textContent=t; el.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>el.hidden=true,3400); }
+const IC = {
+  arrow:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  check:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
+  speaker:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+  play:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  mic:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+};
+
+/* ---------- words ---------- */
+const familyWords = () => D.family.map(f => ({ id:'fam-'+f.id, scene:'我的家人', w:f.name, alt:[], img:f.img, fixed:[0,4,5],
+  hints:['這是我們家裡的人。','','','',f.name[0]+'……','請跟著我說：'+f.name] }));
+const levelsOf = (w) => w.fixed || (D.levels === 6 ? [0,1,2,3,4,5] : [0,1,4,5]);
+const lastOf = (id) => { const h = D.hist[id]; return h && h.length ? h[h.length-1] : null; };
+const todayScene = () => SCENES[Math.floor(Date.now()/86400000) % SCENES.length];
+function pickFive(pool){
+  const score = (w) => { const l = lastOf(w.id); return l ? l.cues + (l.type==='skip'?3:0) : 2.5; };
+  return shuffle(pool).sort((a,b) => score(b) - score(a)).slice(0,5);
+}
+function poolOf(scene){ return scene === '我的家人' ? familyWords() : WORDS.filter(w => w.scene === scene); }
+
+/* ---------- speech + recording ---------- */
+let voice = null;
+function pickVoice(){ try { const vs = speechSynthesis.getVoices(); voice = vs.find(v=>/zh[-_]TW/i.test(v.lang)) || vs.find(v=>/zh/i.test(v.lang)) || null; } catch(e){} }
+if ('speechSynthesis' in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text){
+  if (!('speechSynthesis' in window)) { toast('這個瀏覽器不能唸出聲音，請由陪練者唸給長輩聽。'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/＿＿/g,'……').replace(/……$/,''));
+  u.lang = 'zh-TW'; u.rate = 0.8; if (voice) u.voice = voice;
+  speechSynthesis.speak(u);
+}
+const rec = { mr:null, chunks:[], url:null, on:false, stream:null };
+async function recStart(){
+  try {
+    rec.stream = await navigator.mediaDevices.getUserMedia({ audio:true });
+    rec.chunks = []; rec.mr = new MediaRecorder(rec.stream);
+    rec.mr.ondataavailable = e => rec.chunks.push(e.data);
+    rec.mr.onstop = () => { if (rec.url) URL.revokeObjectURL(rec.url); rec.url = URL.createObjectURL(new Blob(rec.chunks, { type: rec.mr.mimeType || 'audio/webm' })); rec.stream.getTracks().forEach(t=>t.stop()); renderTool(); };
+    rec.mr.start(); rec.on = true; renderTool();
+  } catch(e) { toast('無法使用麥克風。請在瀏覽器允許麥克風權限後再試一次。'); }
+}
+function recStop(){ if (rec.mr && rec.on) { rec.on = false; rec.mr.stop(); } }
+function recPlay(){ if (rec.url) new Audio(rec.url).play().catch(()=>toast('播放失敗，請再試一次。')); }
+function recReset(){ if (rec.on) { rec.on=false; try{ rec.mr.stop(); }catch(e){} } if (rec.url) URL.revokeObjectURL(rec.url); rec.url = null; }
+
+/* ---------- state ---------- */
+const S = { mode:'setup', scene: todayScene(), session:null, famDraft:{ img:null, name:'' } };
+const $tool = document.getElementById('tool');
+
+/* ---------- tool views ---------- */
+function vSetup(){
+  const scenes = SCENES.concat(D.family.length ? ['我的家人'] : []);
+  const typed = ELDERS.includes(D.elder) ? '' : D.elder;
+  return `
+    <div class="field"><span class="fl">陪誰練習</span>
+      <div class="chips">${ELDERS.map(n=>`<button class="chip" data-a="elder" data-v="${n}" aria-pressed="${D.elder===n}">${n}</button>`).join('')}
+        <input class="input" id="elder-input" placeholder="其他稱呼" maxlength="8" value="${esc(typed)}" aria-label="其他稱呼"></div>
+    </div>
+    <div class="field"><span class="fl">選一個主題</span>
+      <div class="themes">${scenes.map(sc => {
+        const pool = poolOf(sc);
+        return `<button class="theme" data-a="scene" data-v="${sc}" aria-pressed="${S.scene===sc}">
+          <span class="tn"><b>${sc}</b>${sc===todayScene() ? '<span class="tag">今日推薦</span>' : `<small>${pool.length} 個詞</small>`}</span>
+          <span class="strip">${pool.slice(0,6).map(w=>`<span>${pic(w)}</span>`).join('')}</span></button>`; }).join('')}
+      </div>
+    </div>
+    <div class="field"><span class="fl">每題最多給幾層提示</span>
+      <div class="chips"><button class="chip" data-a="levels" data-v="6" aria-pressed="${D.levels===6}">6 層，完整</button><button class="chip" data-a="levels" data-v="4" aria-pressed="${D.levels===4}">4 層，簡短</button></div>
+      <p class="fine" style="margin-top:8px">簡短版會略過外觀和句子提示，適合容易疲倦的長輩。</p>
+    </div>
+    <div class="start-row"><button class="btn" data-a="start">開始練習・${S.scene}　5 個詞 ${IC.arrow}</button></div>`;
+}
+
+function vPractice(){
+  const s = S.session, w = s.words[s.i], L = levelsOf(w);
+  const prog = `<div class="tool-top"><span class="label">第 ${s.i+1} 題・共 ${s.words.length} 題　${esc(s.scene)}</span><button class="btn-text" data-a="quit">結束練習</button></div>
+    <div class="progress" style="grid-template-columns:repeat(${s.words.length},minmax(0,1fr))">${s.words.map((_,k)=>{ const r=s.results[k];
+      const c = r ? (r.type==='self'||r.type==='hint' ? 'var(--tea-deep)' : 'var(--earth-light)') : k===s.i ? 'var(--tea)' : '';
+      return `<span${c?` style="background:${c}"`:''}></span>`; }).join('')}</div>`;
+  const recRow = rec.on
+    ? `<button class="btn-text" data-a="rec-stop"><span class="recdot"></span>錄音中，按這裡停止</button>`
+    : `<div class="chips"><button class="btn-text" data-a="rec-start">${IC.mic}${rec.url?'重新錄音':'錄下'+esc(elder())+'說的話'}</button>${rec.url?`<button class="btn-text" data-a="rec-play">${IC.play}聽剛剛錄的</button>`:''}</div>`;
+
+  if (s.answered) {
+    const r = s.answered, last = s.i === s.words.length-1;
+    const head = r.type==='self' ? '自 己 說 出 來 了' : r.type==='hint' ? '說 出 來 了' : r.type==='repeat' ? '跟 著 說 出 來 了' : '下 次 再 一 起 練';
+    let badge = '';
+    if (r.type==='hint') badge = `用了 ${r.cues} 個提示`;
+    if ((r.type==='hint'||r.type==='self') && r.prev && r.prev.type!=='skip' && r.prev.cues > r.cues)
+      badge = r.cues===0 ? `上次需要 ${r.prev.cues} 個提示，這次自己想起來` : `用了 ${r.cues} 個提示，比上次少 ${r.prev.cues-r.cues} 個`;
+    return `${prog}<div class="stage">
+      <div class="pic">${pic(w)}</div>
+      <div class="side">
+        <div class="reveal"><p class="head ${r.type==='skip'||r.type==='repeat'?'calm':''}">${head}</p>
+          <div class="word">${esc(w.w)}</div>
+          ${w.alt.length ? `<p class="alt">說${w.alt.map(esc).join('、')}也算對</p>` : ''}
+          ${badge ? `<span class="badge">${badge}</span>` : ''}</div>
+        <div class="two"><button class="btn-ghost" data-a="speak-word">${IC.speaker}聽唸法</button>${rec.url?`<button class="btn-ghost" data-a="rec-play">${IC.play}聽錄音</button>`:`<button class="btn-ghost" data-a="rec-start">${IC.mic}錄一次</button>`}</div>
+        <button class="btn block" data-a="next">${last ? '看這次的結果' : '下一題'} ${IC.arrow}</button>
+      </div></div>`;
+  }
+
+  if (s.step === 0) {
+    return `${prog}<div class="stage">
+      <div class="pic">${pic(w)}</div>
+      <div class="side">
+        <p class="ask">請${esc(elder())}說說看：這是什麼？<small>先等 5 秒，不急著給提示。</small></p>
+        <div class="actions">
+          <button class="btn block" data-a="said">${IC.check}說出來了</button>
+          <button class="btn-hint block" data-a="hint">給一個提示</button>
+        </div>
+        ${recRow}
+      </div></div>`;
+  }
+
+  const cur = L[s.step-1], isLast = s.step >= L.length;
+  const cols = `grid-template-columns:repeat(${L.length},minmax(0,1fr))`;
+  return `${prog}<div class="stage">
+    <div class="pic">${pic(w)}</div>
+    <div class="side">
+      <div><div class="ladder" style="${cols}">${L.map((_,k)=>`<span class="${k<s.step-1?'on':k===s.step-1?'now':''}"></span>`).join('')}</div>
+        <div class="ladder-l" style="${cols}">${L.map((lv,k)=>`<span class="${k===s.step-1?'now':''}">${LEVEL_NAMES[lv]}</span>`).join('')}</div></div>
+      ${L.slice(0,s.step-1).map(lv=>`<p class="past"><b>${LEVEL_NAMES[lv]}</b>${esc(w.hints[lv])}</p>`).join('')}
+      <div class="hint" aria-live="polite"><p class="lv">提 示 ${s.step}・${LEVEL_NAMES[cur]}</p><p class="tx">${esc(w.hints[cur])}</p>
+        <button class="btn-ghost" data-a="speak-hint">${IC.speaker}唸給${esc(elder())}聽</button></div>
+      <div class="actions">${isLast
+        ? `<button class="btn block" data-a="said">${IC.check}跟著說出來了</button><button class="btn-ghost block" data-a="skip">先跳過，下次再練</button>`
+        : `<button class="btn block" data-a="said">${IC.check}說出來了</button><button class="btn-hint block" data-a="hint">再給一個提示</button>`}</div>
+      ${recRow}
+    </div></div>`;
+}
+
+function meterRow(r){
+  const L = r.levels;
+  const bars = Array.from({length:L},(_,k)=>{ let c='';
+    if (r.type==='self') c = k===0 ? 'var(--tea-deep)' : '';
+    else if (r.type==='hint') c = k < r.cues ? 'var(--hint-line)' : '';
+    else c = 'var(--earth-light)';
+    return `<span${c?` style="background:${c}"`:''}></span>`; }).join('');
+  const st = r.type==='self' ? ['自己說出','var(--tea-deep)'] : r.type==='hint' ? [`${r.cues} 個提示`,'var(--hint)'] : r.type==='repeat' ? ['跟著說出','var(--earth)'] : ['下次再練','#5d6657'];
+  return `<div class="res"><span class="w">${esc(r.w)}</span><div class="meter" style="grid-template-columns:repeat(${L},minmax(0,1fr))">${bars}</div><span class="st" style="color:${st[1]}">${st[0]}</span></div>`;
+}
+
+function vSummary(){
+  const s = S.session; const said = s.results.filter(r=>r.type==='self'||r.type==='hint').length;
+  return `<p class="label">這 次 的 結 果</p>
+    <h3 style="font-size:1.5rem;margin:4px 0 4px">${said ? `說出了 ${said} 個詞` : '這次練完了'}</h3>
+    <p class="muted">${esc(elder())}辛苦了，陪練的你也是。長條代表用了幾個提示，越短越好。</p>
+    <div class="res-list">${s.results.map(meterRow).join('')}</div>
+    <div class="note-box" style="margin:0 0 20px"><p><strong>陪練小提醒</strong><br>${TIPS[D.sessions.length % TIPS.length]}</p></div>
+    <div class="start-row"><button class="btn" data-a="again">再練一輪 ${IC.arrow}</button><button class="btn-ghost" data-a="setup">換主題</button></div>`;
+}
+
+function renderTool(){
+  $tool.innerHTML = S.mode==='practice' ? vPractice() : S.mode==='summary' ? vSummary() : vSetup();
+}
+
+/* ---------- records ---------- */
+function renderRecords(){
+  const el = document.getElementById('records');
+  const words = Object.keys(D.hist);
+  if (!D.sessions.length) { el.innerHTML = `<div class="empty">完成第一次練習後，這裡會出現練習次數、每個詞需要的提示數，以及進步的詞。</div>`; return; }
+  const ses = D.sessions.slice(-10);
+  const self = words.filter(w => lastOf(w).type==='self').length;
+  const improved = words.map(w => ({ w, h:D.hist[w] })).filter(x => x.h.length>1 && x.h.at(-1).type!=='skip' && x.h.at(-1).cues < x.h[0].cues)
+    .sort((a,b)=>(b.h[0].cues-b.h.at(-1).cues)-(a.h[0].cues-a.h.at(-1).cues)).slice(0,5);
+  el.innerHTML = `
+    <div class="stats"><div class="stat"><b>${D.sessions.length}</b><span>練習次數</span></div><div class="stat"><b>${words.length}</b><span>練過的詞</span></div><div class="stat"><b>${self}</b><span>現在能自己說出</span></div></div>
+    <div class="chart-box"><h3>平均每個詞用了幾個提示</h3><p class="fine">最近 ${ses.length} 次練習。長條越來越短，代表需要的幫忙越來越少。</p>
+      <div class="chart">${ses.map((x,k)=>{ const last=k===ses.length-1; return `<div><em>${x.avg.toFixed(1)}</em><i class="${last?'last':''}" style="height:${Math.max(3,Math.round(x.avg/6*100))}%"></i></div>`; }).join('')}</div>
+      <div class="chart-x"><span>${fmtDay(ses[0].at)}</span><span>${fmtDay(ses.at(-1).at)}</span></div></div>
+    ${improved.length ? `<h3 style="font-size:1.1rem;margin:0 0 8px">進步的詞</h3><div class="res-list">${improved.map(x=>`<div class="res"><span class="w">${esc(x.w)}</span><span class="muted" style="font-size:.95rem">從 ${x.h[0].cues} 個提示 → ${x.h.at(-1).cues===0?'自己說出':x.h.at(-1).cues+' 個提示'}</span><span></span></div>`).join('')}</div>` : ''}
+    <div class="start-row"><button class="btn-ghost" data-a="share">複製練習摘要，傳給語言治療師</button><button class="btn-text" data-a="clear">清除所有紀錄</button></div>
+    <div id="clear-confirm" hidden><p style="margin:14px 0 8px">確定要清除所有練習紀錄嗎？家人照片會保留。清除後不能復原。</p><div class="start-row"><button class="btn-ghost" data-a="clear-no">取消</button><button class="btn-hint" data-a="clear-yes">確定清除</button></div></div>`;
+}
+
+/* ---------- family ---------- */
+function renderFamily(){
+  const f = S.famDraft;
+  document.getElementById('family').innerHTML = `
+    ${D.family.length ? `<div class="fam-grid">${D.family.map(x=>`<div class="fam"><img src="${x.img}" alt="${esc(x.name)}的照片"><div class="fr"><b>${esc(x.name)}</b><button data-a="fam-del" data-v="${x.id}">刪除</button></div></div>`).join('')}</div>` : ''}
+    <div class="add-fam">
+      <label class="drop" for="fam-file">${f.img ? `<img src="${f.img}" alt="">` : '選一張照片<br><span style="font-size:.8rem;color:var(--earth)">臉清楚、一張一個人</span>'}<input type="file" id="fam-file" accept="image/*"></label>
+      <div><div class="field" style="margin-bottom:14px"><label class="fl" for="fam-name">怎麼稱呼他？</label><input class="input" id="fam-name" style="width:100%;max-width:18rem" placeholder="例如：小明、女兒、阿弟" maxlength="8" value="${esc(f.name)}"></div>
+        <button class="btn-ghost" data-a="fam-add">加入家人</button>
+        ${D.family.length ? `<p class="fine" style="margin-top:12px">加入後，在上方「選一個主題」選擇「我的家人」就能開始練習。</p>` : ''}</div>
+    </div>`;
+}
+function compress(file){
+  return new Promise((res, rej) => {
+    const img = new Image(); const url = URL.createObjectURL(file);
+    img.onload = () => { const m = 640, k = Math.min(1, m / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width*k); c.height = Math.round(img.height*k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', .82)); };
+    img.onerror = () => { URL.revokeObjectURL(url); rej(); };
+    img.src = url;
+  });
+}
+
+/* ---------- flow ---------- */
+function start(words, scene){
+  if (!words.length) { toast('這個主題還沒有詞。'); return; }
+  recReset();
+  S.session = { scene, words, i:0, step:0, results:[], answered:null };
+  S.mode = 'practice'; renderTool(); $tool.scrollIntoView({ behavior:'smooth', block:'start' });
+}
+function record(type){
+  const s = S.session, w = s.words[s.i], L = levelsOf(w);
+  const t = type==='said' ? (s.step===0 ? 'self' : s.step>=L.length ? 'repeat' : 'hint') : type;
+  const entry = { type:t, cues: t==='self' ? 0 : t==='hint' ? s.step : L.length, at: Date.now() };
+  const prev = lastOf(w.id);
+  (D.hist[w.id] = D.hist[w.id] || []).push(entry);
+  s.results.push({ w:w.w, type:t, cues:entry.cues, levels:L.length });
+  s.answered = { ...entry, prev }; save();
+}
+function finish(){
+  const s = S.session; recReset();
+  if (!s.results.length) { S.mode='setup'; renderTool(); return; }
+  D.sessions.push({ at:Date.now(), avg: s.results.reduce((a,r)=>a+r.cues,0)/s.results.length, n:s.results.length }); save();
+  S.mode='summary'; renderTool(); renderRecords(); $tool.scrollIntoView({ behavior:'smooth', block:'start' });
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const a = b.dataset.a, v = b.dataset.v, s = S.session;
+  switch (a) {
+    case 'elder': D.elder = v; save(); renderTool(); break;
+    case 'scene': S.scene = v; renderTool(); break;
+    case 'levels': D.levels = +v; save(); renderTool(); break;
+    case 'start': start(pickFive(poolOf(S.scene)), S.scene); break;
+    case 'hint': s.step++; renderTool(); break;
+    case 'said': record('said'); renderTool(); break;
+    case 'skip': record('skip'); renderTool(); break;
+    case 'speak-hint': { const w = s.words[s.i], lv = levelsOf(w)[s.step-1]; speak(lv===5 ? w.w : lv===4 ? w.w[0] : w.hints[lv]); break; }
+    case 'speak-word': speak(s.words[s.i].w); break;
+    case 'rec-start': recStart(); break;
+    case 'rec-stop': recStop(); break;
+    case 'rec-play': recPlay(); break;
+    case 'next': if (s.i >= s.words.length-1) finish(); else { s.i++; s.step=0; s.answered=null; recReset(); renderTool(); } break;
+    case 'quit': finish(); break;
+    case 'again': start(shuffle(S.session.words), S.session.scene); break;
+    case 'setup': S.mode='setup'; renderTool(); break;
+    case 'share': {
+      const lines = [`慢慢說・居家找詞練習摘要（${new Date().toLocaleDateString('zh-TW')}）`, `練習對象：${elder()}`, `練習次數：${D.sessions.length} 次`, ''];
+      Object.entries(D.hist).forEach(([w,h]) => { const l=h.at(-1);
+        lines.push(`${w}：練 ${h.length} 次，第一次${h[0].type==='self'?'自己說出':h[0].cues+' 個提示'}，最近一次${l.type==='self'?'自己說出':l.type==='hint'?l.cues+' 個提示':l.type==='repeat'?'跟著說出':'未說出'}`); });
+      lines.push('', '提示順序：類別、用途、外觀、句子、字音、跟讀', '由語聲山語 talkingslp.com 慢慢說工具產生');
+      const text = lines.join('\n');
+      (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(
+        () => toast('已複製練習摘要，可以貼到 LINE 或 Email 傳給語言治療師。'),
+        () => toast('無法自動複製，請截圖本區傳給語言治療師。'));
+      break; }
+    case 'clear': document.getElementById('clear-confirm').hidden = false; break;
+    case 'clear-no': document.getElementById('clear-confirm').hidden = true; break;
+    case 'clear-yes': D.sessions=[]; D.hist={}; save(); renderRecords(); toast('已清除練習紀錄。'); break;
+    case 'fam-add': {
+      const name = (document.getElementById('fam-name').value||'').trim();
+      if (!S.famDraft.img) { toast('請先選一張照片。'); break; }
+      if (!name) { toast('請輸入怎麼稱呼這位家人。'); break; }
+      D.family.push({ id: Date.now().toString(36), name, img:S.famDraft.img });
+      if (!save()) { D.family.pop(); break; }
+      S.famDraft = { img:null, name:'' }; toast(`已加入「${name}」。`); renderFamily(); renderTool(); break; }
+    case 'fam-del': D.family = D.family.filter(x=>x.id!==v); save(); if (S.scene==='我的家人' && !D.family.length) S.scene=todayScene(); renderFamily(); if (S.mode==='setup') renderTool(); break;
+  }
+});
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'elder-input') { D.elder = e.target.value.trim(); save();
+    document.querySelectorAll('[data-a="elder"]').forEach(b=>b.setAttribute('aria-pressed', b.dataset.v===D.elder)); }
+  if (e.target.id === 'fam-name') S.famDraft.name = e.target.value;
+});
+document.addEventListener('change', async (e) => {
+  if (e.target.id === 'fam-file' && e.target.files[0]) {
+    try { S.famDraft.img = await compress(e.target.files[0]); S.famDraft.name = document.getElementById('fam-name').value; renderFamily(); }
+    catch(err) { toast('這張照片打不開，請換一張試試。'); }
+  }
+});
+
+renderTool(); renderRecords(); renderFamily();
+</script>
+</body>
+</html>
